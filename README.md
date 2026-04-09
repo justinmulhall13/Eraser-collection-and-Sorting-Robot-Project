@@ -3,7 +3,7 @@
 ### Repository Structure
 This project is organized into the following specialized directories:
 
-* **Conceptual Ideas** Foundational concepts created at the project's inception, including initial sketches and early prototypes.
+* **Conceptual Ideas** Foundational concepts created at the project's inception, including concept notes used for the ideation process.
     
 * **Prototype Sketches** Visualizations of the initial product prototype and the final sorter/collector mechanisms.
     
