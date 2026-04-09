@@ -7,9 +7,7 @@ This project is organized into the following specialized directories:
     
 * **Arduino IDE Code & Flowcharts** Complete ESP32 source code for both the sorter and collector. Includes flowcharts to visualize the logic step-by-step.
     
-* **SOLIDWORKS Files** Full CAD assemblies and parts for the final robot, including electronics and 3D-printed components.
-    
-* **Engineering Drawings** Detailed e-drawings required for the manufacturing and assembly of the final product.
+* **SOLIDWORKS Files** Full CAD assemblies and parts for the final robot, including electronics and 3D-printed components. This also includes detailed e-drawings required for the manufacturing and assembly of the final product.
     
 * **Circuit Schematics** Wiring diagrams for the ESP32 systems, divided between the sorting station and the mobile collector.
     
